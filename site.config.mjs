@@ -6,12 +6,12 @@ export const SITE = {
   proprietor: 'Krishnan Suganthi',
   gstin: '33ENMPS4453L1ZD',
   address: 'B3J, Rangakavery Apartment, Chockalingapuram, Edamalaipatty Pudur, Tiruchirappalli, Tamil Nadu 620012, India',
-  email: 'support@chennaitreat.com',
+  email: 'support@bookmytreat.in',
   phone: '+91 93847 67733',
   phoneHref: '+919384767733',
   whatsapp: 'https://wa.me/919384767733',
   hours: 'Mon to Sat, 10 am to 6 pm',
-  grievance: { name: 'Ilangovan Rajendran', email: 'grievance@chennaitreat.com' },
+  grievance: { name: 'Ilangovan Rajendran', email: 'grievance@bookmytreat.in' },
   people: [
     { initials: 'KS', name: 'Krishnan Suganthi', role: 'Proprietor' },
     { initials: 'IR', name: 'Ilangovan Rajendran', role: 'Product and technology' },
@@ -23,11 +23,11 @@ export const SITE = {
   formEndpoint: '',
 
   chennaitreat: {
-    site: 'https://chennaitreat.com',
-    storePartner: 'https://chennaitreat.com/contact',
+    site: 'https://bookmytreat.in',
+    storePartner: 'https://bookmytreat.in/contact',
     // Set these when the apps are live in the stores; empty hides the button.
     playStore: '',
     appStore: '',
   },
-  updated: '13 November 2026',
+  updated: '5 December 2026',
 };

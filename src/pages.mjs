@@ -19,18 +19,18 @@ function header(path, inHero) {
 function mobileMenu(path) {
   return `<div class="mmenu" id="mmenu" role="dialog" aria-modal="true" aria-label="Menu"><div class="top">${logo()}<button class="x" type="button" aria-label="Close menu" data-menu-close>${I.x}</button></div>
 <nav>${NAV.map(([p, l]) => `<a href="${href(p)}" class="${p === path ? 'on' : ''}">${l} ${I.arrow}</a>`).join('')}</nav>
-<div style="margin-top:auto;padding:24px 0 32px;display:grid;gap:10px"><a class="btn p" style="justify-content:center" href="/contact/">Start a project</a>${ext(CT.site, 'Visit ChennaiTreat', 'o" style="justify-content:center')}<div style="color:#7F88B0;font-size:13px;text-align:center;margin-top:8px"><a href="tel:${SITE.phoneHref}">${SITE.phone}</a> · <a href="mailto:${SITE.email}">${SITE.email}</a></div></div></div>`;
+<div style="margin-top:auto;padding:24px 0 32px;display:grid;gap:10px"><a class="btn p" style="justify-content:center" href="/contact/">Start a project</a>${ext(CT.site, 'Visit BookMyTreat', 'o" style="justify-content:center')}<div style="color:#7F88B0;font-size:13px;text-align:center;margin-top:8px"><a href="tel:${SITE.phoneHref}">${SITE.phone}</a> · <a href="mailto:${SITE.email}">${SITE.email}</a></div></div></div>`;
 }
 
 function footer() {
   return `<footer class="ftr"><div class="wrap"><div class="top">
-<div class="about">${logoFull()}<p>AK Systems builds quality software products and services, and operates ChennaiTreat, a local deals and voucher platform for Tamil Nadu.</p>
+<div class="about">${logoFull()}<p>AK Systems builds quality software products and services, and operates BookMyTreat, a local deals and voucher platform for Tamil Nadu.</p>
 <div style="color:#7F88B0;font-size:13px;line-height:1.7">GSTIN <span class="mono" style="color:#C9CFF0">${SITE.gstin}</span><br>Tiruchirappalli, Tamil Nadu</div></div>
 <div><h4>Company</h4><ul><li><a href="/about/">About</a></li><li><a href="/quality/">Quality approach</a></li><li><a href="/contact/?topic=Careers">Careers</a></li><li><a href="/contact/">Contact</a></li></ul></div>
 <div><h4>What we do</h4><ul><li><a href="/products/">Products</a></li><li><a href="/services/">Software services</a></li><li><a href="/services/">Mobile apps</a></li><li><a href="/quality/">QA &amp; testing</a></li></ul></div>
-<div><h4>ChennaiTreat</h4><ul><li><a href="${CT.site}" target="_blank" rel="noopener">chennaitreat.com</a></li><li><a href="/products/#customer-app">Customer app</a></li><li><a href="${CT.storePartner}" target="_blank" rel="noopener">Become a store partner</a></li><li><a href="/products/#store-app">Store partner app</a></li></ul></div>
+<div><h4>BookMyTreat</h4><ul><li><a href="${CT.site}" target="_blank" rel="noopener">bookmytreat.in</a></li><li><a href="/products/#customer-app">Customer app</a></li><li><a href="${CT.storePartner}" target="_blank" rel="noopener">Become a store partner</a></li><li><a href="/products/#store-app">Store partner app</a></li></ul></div>
 <div><h4>Legal</h4><ul><li><a href="/privacy/">Privacy policy</a></li><li><a href="/terms/">Terms of use</a></li><li><a href="/refund-policy/">Refund &amp; cancellation</a></li><li><a href="/grievance/">Grievance officer</a></li></ul></div>
-</div><div class="bottom"><span>© ${new Date().getFullYear()} ${SITE.name}. A sole proprietorship of ${SITE.proprietor}.</span><span>ChennaiTreat is a product of ${SITE.name}.</span></div></div></footer>`;
+</div><div class="bottom"><span>© ${new Date().getFullYear()} ${SITE.name}. A sole proprietorship of ${SITE.proprietor}.</span><span>BookMyTreat is a product of ${SITE.name}.</span></div></div></footer>`;
 }
 
 const ctaBand = () => `<section class="sec" style="padding-top:0"><div class="wrap"><div class="band"><div><h2>Have a product in mind?</h2><p>Tell us what you want to build. We reply within one working day with next steps and a mockup plan.</p></div><div class="btns"><a class="btn d" href="/contact/">Start a project ${I.arrow}</a><a class="btn o" href="mailto:${SITE.email}">Email us</a></div></div></div></section>`;
@@ -47,7 +47,7 @@ function layout({ path, title, description, body, darkHero = false }) {
     '@context': 'https://schema.org', '@type': 'Organization', name: SITE.name, url: SITE.url, logo: SITE.url + '/assets/icon-512.png',
     email: SITE.email, telephone: SITE.phoneHref, taxID: SITE.gstin,
     address: { '@type': 'PostalAddress', streetAddress: 'B3J, Rangakavery Apartment, Chockalingapuram, Edamalaipatty Pudur', addressLocality: 'Tiruchirappalli', addressRegion: 'Tamil Nadu', postalCode: '620012', addressCountry: 'IN' },
-    brand: { '@type': 'Brand', name: 'ChennaiTreat', url: CT.site },
+    brand: { '@type': 'Brand', name: 'BookMyTreat', url: CT.site },
   };
   return `<!doctype html>
 <html lang="en">
@@ -89,9 +89,9 @@ ${footer()}
 
 const home = () => `
 <section class="hero">${header('/', true)}<div class="wrap"><div class="hero-in"><div>
-<a class="pill" href="${CT.storePartner}" target="_blank" rel="noopener"><i>LIVE</i> ChennaiTreat is now open for store partners</a>
+<a class="pill" href="${CT.storePartner}" target="_blank" rel="noopener"><i>LIVE</i> BookMyTreat is now open for store partners</a>
 <h1>Quality software, <em>designed, built and run</em> by AK Systems.</h1>
-<p class="lead">We build web and mobile products for businesses in Tamil Nadu and beyond, and we run our own: ChennaiTreat, where local stores publish deals and customers redeem vouchers.</p>
+<p class="lead">We build web and mobile products for businesses in Tamil Nadu and beyond, and we run our own: BookMyTreat, where local stores publish deals and customers redeem vouchers.</p>
 <div class="btns" style="display:flex;gap:12px"><a class="btn p" href="/products/">Explore our products ${I.arrow}</a><a class="btn o" href="/contact/">Talk to us</a></div></div>
 <div class="hero-art" aria-hidden="true"><div class="desk"><div class="bar"><i></i><i></i><i></i></div>${img('admin-home', '', 1200, 750, ' loading="eager"')}</div>
 ${phone('cust-home', '')}
@@ -100,22 +100,22 @@ ${phone('cust-home', '')}
 <section class="facts"><div class="wrap">
 <div class="fact"><small>Registered</small><b>GST registered business</b></div>
 <div class="fact"><small>Based in</small><b>Tiruchirappalli, TN</b></div>
-<div class="fact"><small>Live product</small><b>ChennaiTreat</b></div>
+<div class="fact"><small>Live product</small><b>BookMyTreat</b></div>
 <div class="fact"><small>Platforms</small><b>Web · Android · iOS</b></div></div></section>
 
 <section class="sec"><div class="wrap"><div class="sec-h"><span class="eyebrow">What we do</span><h2>Products we own, and software we build for you</h2><p class="lead">The same team, process and quality checks go into our own platform and into client work.</p></div>
 <div class="grid g3">
-<div class="card"><div class="ic">${I.box}</div><h3>Software products</h3><p>We design and operate our own products end to end, from first mockup to app store release and day to day support.</p><ul class="ticks"><li>ChennaiTreat deals platform</li><li>Subscription billing and GST invoices</li><li>Admin, audit and reporting tools</li></ul></div>
+<div class="card"><div class="ic">${I.box}</div><h3>Software products</h3><p>We design and operate our own products end to end, from first mockup to app store release and day to day support.</p><ul class="ticks"><li>BookMyTreat deals platform</li><li>Subscription billing and GST invoices</li><li>Admin, audit and reporting tools</li></ul></div>
 <div class="card"><div class="ic">${I.code}</div><h3>Software services</h3><p>Custom web portals, Android and iOS apps, and backend APIs built for your business and handed over with full source.</p><ul class="ticks"><li>Web and mobile apps</li><li>Microservice backends and APIs</li><li>Cloud deployment and support</li></ul></div>
 <div class="card"><div class="ic">${I.shield}</div><h3>Quality engineering</h3><p>Design reviews, automated tests, code review on every change and a release checklist before anything goes live.</p><ul class="ticks"><li>Mockups approved before code</li><li>Automated and manual testing</li><li>Security and privacy checks</li></ul></div>
 </div></div></section>
 
 <section class="sec soft"><div class="wrap"><div class="ct"><div>
 <span class="eyebrow c">Our product</span>
-<div class="ct-logo">${CTMARK}<span>Chennai<b>Treat</b></span></div>
+<div class="ct-logo">${CTMARK}<span>BookMy<b>Treat</b></span></div>
 <p class="lead" style="color:#5B6382">Local deals, simple vouchers. Customers find offers from nearby stores, claim a voucher in one tap and show the QR code at the counter. Stores scan it and the redemption is recorded.</p>
 <div class="apps"><div class="app"><b>Customer app</b><small>Browse deals, claim and redeem vouchers, rate stores.</small></div><div class="app"><b>Store partner app</b><small>Publish offers, scan vouchers, manage branches and staff.</small></div><div class="app"><b>Admin portal</b><small>Approvals, billing, audit trail and support.</small></div></div>
-<div class="btns" style="display:flex;gap:12px">${ext(CT.site, `Visit chennaitreat.com ${I.arrow}`, 'c')}${ext(CT.storePartner, 'Become a store partner', 's')}</div></div>
+<div class="btns" style="display:flex;gap:12px">${ext(CT.site, `Visit bookmytreat.in ${I.arrow}`, 'c')}${ext(CT.storePartner, 'Become a store partner', 's')}</div></div>
 <div class="ct-phones" aria-hidden="true">${phone('cust-qr', '', 'p1')}${phone('store-offers', '', 'p2')}</div>
 </div></div></section>
 
@@ -131,27 +131,27 @@ ${phone('cust-home', '')}
 <div class="stack">${['Angular', 'Ionic + Capacitor', 'Android', 'iOS', 'Java 21', 'Spring Boot', 'Microservices', 'Apache Kafka', 'PostgreSQL', 'Flyway', 'REST APIs', 'Razorpay', 'Firebase push', 'AWS / DigitalOcean', 'GitHub'].map(s => `<span>${s}</span>`).join('')}</div></div></section>
 ${ctaBand()}`;
 
-const products = () => `${phero('Products', 'Products we build and run', 'AK Systems owns and operates its products end to end. Our first product is ChennaiTreat, a deals and voucher redemption platform for local stores.')}
+const products = () => `${phero('Products', 'Products we build and run', 'AK Systems owns and operates its products end to end. Our first product is BookMyTreat, a deals and voucher redemption platform for local stores.')}
 <section class="sec" style="padding-top:64px"><div class="wrap">
-<div style="display:flex;align-items:center;gap:16px;flex-wrap:wrap;margin-bottom:8px"><div class="ct-logo" style="margin:0">${CTMARK}<span>Chennai<b>Treat</b></span></div><span class="chip" style="background:#E7F7F1;color:#0B7A5B">● Live</span>${ext(CT.site, `Visit chennaitreat.com ${I.arrow}`, 'c" style="margin-left:auto')}</div>
+<div style="display:flex;align-items:center;gap:16px;flex-wrap:wrap;margin-bottom:8px"><div class="ct-logo" style="margin:0">${CTMARK}<span>BookMy<b>Treat</b></span></div><span class="chip" style="background:#E7F7F1;color:#0B7A5B">● Live</span>${ext(CT.site, `Visit bookmytreat.in ${I.arrow}`, 'c" style="margin-left:auto')}</div>
 <p class="lead" style="max-width:760px">One platform with three apps. Stores publish offers, customers claim vouchers, and every redemption is checked and recorded.</p>
 
 <div class="appblk" id="customer-app"><div class="txt"><span class="tag">FOR CUSTOMERS</span><h2>Customer app</h2><p class="lead" style="margin:12px 0">Find deals from stores near you, claim a voucher and show the QR at the counter.</p>
 <ul class="ticks c"><li>Deals by category, area and distance</li><li>One tap claim with OTP sign in</li><li>Voucher wallet with QR codes</li><li>Save favourite stores and rate visits</li></ul>
 <div style="display:flex;gap:12px;margin-top:24px;flex-wrap:wrap">${ext(CT.site, 'Open web app', 'c')}${storeBtns()}</div></div>
-<div class="shot-ph">${phone('cust-home', 'ChennaiTreat customer app home screen with nearby deals', '', 'left:12%')}${phone('cust-qr', 'Voucher with QR code in the ChennaiTreat customer app', '', 'left:54%;top:80px')}</div></div>
+<div class="shot-ph">${phone('cust-home', 'BookMyTreat customer app home screen with nearby deals', '', 'left:12%')}${phone('cust-qr', 'Voucher with QR code in the BookMyTreat customer app', '', 'left:54%;top:80px')}</div></div>
 
 <div class="appblk rev" id="store-app"><div class="txt"><span class="tag">FOR STORES</span><h2>Store partner app</h2><p class="lead" style="margin:12px 0">Everything a shop owner needs to run offers, on phone or web.</p>
 <ul class="ticks c"><li>Create offers with price, timings and limits</li><li>Scan and redeem customer vouchers</li><li>Branches, opening hours and shop location</li><li>Staff accounts and monthly subscription</li></ul>
 <div style="display:flex;gap:12px;margin-top:24px;flex-wrap:wrap">${ext(CT.storePartner, `Register your store ${I.arrow}`, 'c')}</div></div>
-<div class="shot-ph">${phone('store-home', 'ChennaiTreat store partner app home screen', '', 'left:12%')}${phone('store-offers', 'Offers list in the store partner app', '', 'left:54%;top:80px')}</div></div>
+<div class="shot-ph">${phone('store-home', 'BookMyTreat store partner app home screen', '', 'left:12%')}${phone('store-offers', 'Offers list in the store partner app', '', 'left:54%;top:80px')}</div></div>
 
 <div class="appblk" id="admin"><div class="txt"><span class="tag">FOR OUR TEAM</span><h2>Admin portal</h2><p class="lead" style="margin:12px 0">The control room that keeps the platform trustworthy.</p>
 <ul class="ticks c"><li>Store, offer, photo and location approvals</li><li>Subscription plans, payments and GST invoices</li><li>Full audit trail and security events</li><li>App settings, themes and support tools</li></ul></div>
-<div class="shot-ph"><div class="desk">${img('admin-audit', 'ChennaiTreat admin portal audit dashboard', 1200, 750)}</div></div></div>
+<div class="shot-ph"><div class="desk">${img('admin-audit', 'BookMyTreat admin portal audit dashboard', 1200, 750)}</div></div></div>
 </div></section>
 
-<section class="sec soft"><div class="wrap"><div class="sec-h"><span class="eyebrow">Under the hood</span><h2>Built to grow, run by a small team</h2><p class="lead">ChennaiTreat runs on independent services that talk through events, so each part can grow and be fixed on its own.</p></div>
+<section class="sec soft"><div class="wrap"><div class="sec-h"><span class="eyebrow">Under the hood</span><h2>Built to grow, run by a small team</h2><p class="lead">BookMyTreat runs on independent services that talk through events, so each part can grow and be fixed on its own.</p></div>
 <div class="arch">${[['API gateway', 'Single secure entry'], ['User service', 'Accounts, OTP, roles'], ['Store service', 'Stores, branches, billing'], ['Offer service', 'Offers and banners'], ['Voucher service', 'Claims and redemptions'], ['Rating service', 'Reviews and replies'], ['Location service', 'Areas and distance'], ['Category service', 'Categories and icons'], ['Notification service', 'SMS, email, push'], ['Audit service', 'Who did what, when']].map(([a, b]) => `<div class="svc">${a}<small>${b}</small></div>`).join('')}</div>
 <div class="next" style="margin-top:40px"><div class="ic" style="margin:0">${I.box}</div><div><h3>More products are on the way</h3><p style="color:var(--muted);margin-top:4px">We are exploring tools for small retailers and service businesses. Want early access or have an idea? Tell us.</p></div><a class="btn s" style="margin-left:auto" href="/contact/?topic=Other">Share an idea</a></div>
 </div></section>${ctaBand()}`;
@@ -171,7 +171,7 @@ ${[[I.phone, 'Mobile apps', 'Android and iOS apps from one codebase, published t
 <div class="model hl"><span class="eyebrow">Most flexible</span><h3>Dedicated team</h3><p class="when">Best for products that keep growing.</p><ul class="ticks"><li>Monthly plan, change priorities anytime</li><li>Weekly demo builds</li><li>Developers plus QA from one team</li></ul></div>
 <div class="model"><span class="eyebrow">After launch</span><h3>Support and care</h3><p class="when">Best for live apps that must stay healthy.</p><ul class="ticks"><li>Monitoring, backups and updates</li><li>Agreed response times</li><li>Small changes every month</li></ul></div>
 </div></div></section>
-<section class="sec"><div class="wrap grid g2" style="gap:56px;align-items:center"><div><span class="eyebrow">Proof, not promises</span><h2 style="margin:10px 0 14px">Our own platform is our portfolio</h2><p class="lead">ChennaiTreat covers what most businesses need: OTP sign in, maps, payments, subscriptions, GST invoices, push notifications, admin approvals and an audit trail. We bring the same building blocks to your project.</p><a class="btn s" style="margin-top:24px" href="/products/">See ChennaiTreat ${I.arrow}</a></div>
+<section class="sec"><div class="wrap grid g2" style="gap:56px;align-items:center"><div><span class="eyebrow">Proof, not promises</span><h2 style="margin:10px 0 14px">Our own platform is our portfolio</h2><p class="lead">BookMyTreat covers what most businesses need: OTP sign in, maps, payments, subscriptions, GST invoices, push notifications, admin approvals and an audit trail. We bring the same building blocks to your project.</p><a class="btn s" style="margin-top:24px" href="/products/">See BookMyTreat ${I.arrow}</a></div>
 <div class="shot-ph" style="background:var(--sky)" aria-hidden="true"><div class="desk" style="left:40px">${img('admin-home', '', 1200, 750)}</div>${phone('store-home', '', '', 'left:auto;right:30px;top:120px;width:170px')}</div></div></section>
 ${ctaBand()}`;
 
@@ -194,7 +194,7 @@ ${[[I.eye, 'Weekly demo', 'A working build you can try every week.'], [I.doc, 'W
 const about = () => `${phero('About', 'A small team that builds software properly', 'AK Systems is a software company from Tiruchirappalli, Tamil Nadu. We build products we are proud to run ourselves, and we build the same way for our clients.')}
 <section class="sec" style="padding-top:64px"><div class="wrap grid g2" style="gap:56px">
 <div><span class="eyebrow">Our story</span><h2 style="margin:10px 0 16px">From one local idea to a full platform</h2>
-<p class="lead" style="margin-bottom:14px">We started AK Systems to build useful, honest software for local businesses. Our first product, ChennaiTreat, helps neighbourhood stores bring in customers with simple deals and vouchers.</p>
+<p class="lead" style="margin-bottom:14px">We started AK Systems to build useful, honest software for local businesses. Our first product, BookMyTreat, helps neighbourhood stores bring in customers with simple deals and vouchers.</p>
 <p class="lead">Building and running our own platform taught us what good software needs: clear design, careful testing, strong security and real support. Those lessons now go into every client project.</p></div>
 <div class="grid" style="gap:16px">
 <div class="card"><div class="ic">${I.users}</div><h3>Mission</h3><p>Make reliable, affordable software for businesses in Tamil Nadu and beyond.</p></div>
@@ -203,14 +203,14 @@ const about = () => `${phero('About', 'A small team that builds software properl
 <section class="sec soft"><div class="wrap grid g2" style="gap:24px;align-items:stretch">
 <div class="entity"><span class="eyebrow">Company details</span><h3 style="margin:8px 0 20px">${SITE.name}</h3><dl>
 <dt>Legal form</dt><dd>${SITE.legalForm}</dd><dt>Proprietor</dt><dd>${SITE.proprietor}</dd><dt>GSTIN</dt><dd class="mono">${SITE.gstin}</dd>
-<dt>Registered office</dt><dd>${SITE.address}</dd><dt>Brands</dt><dd>ChennaiTreat</dd></dl></div>
+<dt>Registered office</dt><dd>${SITE.address}</dd><dt>Brands</dt><dd>BookMyTreat</dd></dl></div>
 <div class="map">${mapSvg()}</div></div></section>
 <section class="sec"><div class="wrap"><div class="sec-h"><span class="eyebrow">People</span><h2>Who you will work with</h2></div><div class="grid g2">
 ${SITE.people.map(p => `<div class="card person"><div class="av">${p.initials}</div><div><h3>${p.name}</h3><p style="margin-top:2px">${p.role}</p></div></div>`).join('')}
 </div></div></section>${ctaBand()}`;
 
-const TOPICS = ['New project', 'ChennaiTreat store partner', 'Support', 'Careers', 'Other'];
-const contact = () => `${phero('Contact', 'Let’s talk', 'Tell us about your project, ask about ChennaiTreat, or get support. We reply within one working day.')}
+const TOPICS = ['New project', 'BookMyTreat store partner', 'Support', 'Careers', 'Other'];
+const contact = () => `${phero('Contact', 'Let’s talk', 'Tell us about your project, ask about BookMyTreat, or get support. We reply within one working day.')}
 <section class="sec" style="padding-top:56px"><div class="wrap grid cgrid" style="grid-template-columns:1.4fr 1fr;gap:48px;align-items:start">
 <form class="form" id="contact-form" data-endpoint="${SITE.formEndpoint}" data-email="${SITE.email}" novalidate><h3 style="margin-bottom:18px">Send us a message</h3>
 <fieldset class="fld" style="border:0"><legend style="font-size:13px;font-weight:700;margin-bottom:6px">What is it about?</legend><div class="seg">${TOPICS.map((t, i) => `<label><input type="radio" name="topic" value="${t}"${i === 0 ? ' checked' : ''}><span>${t}</span></label>`).join('')}</div></fieldset>
@@ -220,7 +220,7 @@ const contact = () => `${phero('Contact', 'Let’s talk', 'Tell us about your pr
 <input class="hp" type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
 <div style="display:flex;align-items:center;gap:16px;flex-wrap:wrap"><button class="btn p" type="submit">Send message ${I.arrow}</button><small style="color:var(--muted);font-size:13px">By sending, you agree to our <a href="/privacy/" style="text-decoration:underline">privacy policy</a>.</small></div>
 <div class="form-msg" role="status" aria-live="polite"></div></form>
-<div class="cinfo"><div class="row"><div class="ic">${I.mail}</div><div><small>Projects, ChennaiTreat stores and support</small><b><a href="mailto:${SITE.email}">${SITE.email}</a></b></div></div>
+<div class="cinfo"><div class="row"><div class="ic">${I.mail}</div><div><small>Projects, BookMyTreat stores and support</small><b><a href="mailto:${SITE.email}">${SITE.email}</a></b></div></div>
 <div class="row"><div class="ic">${I.call}</div><div><small>Phone and WhatsApp, ${SITE.hours}</small><b><a href="tel:${SITE.phoneHref}">${SITE.phone}</a></b> · <a href="${SITE.whatsapp}" target="_blank" rel="noopener" style="color:var(--blue);font-weight:600;font-size:14px">WhatsApp</a></div></div>
 <div class="row"><div class="ic">${I.pin}</div><div><small>Registered office</small><b style="font-weight:600">${SITE.address}</b></div></div>
 <div class="row" style="border:0"><div class="ic">${I.shield}</div><div><small>Grievance officer</small><b>${SITE.grievance.name}</b><br><a href="mailto:${SITE.grievance.email}" style="font-size:14px;color:var(--muted)">${SITE.grievance.email}</a></div></div>
@@ -236,10 +236,10 @@ function legalPage(path, title, intro, sections) {
 <div class="wrap legal"><aside class="toc"><b>On this page</b>${sections.map(([h]) => `<a href="#${slug(h)}">${h}</a>`).join('')}</aside>
 <article class="doc">${sections.map(([h, body], i) => `<h2 id="${slug(h)}">${i + 1}. ${h}</h2>${body}`).join('\n')}</article></div>`;
 }
-const who = `<p>This website, <a href="${SITE.url}">ak-systems.in</a>, is run by <b>${SITE.name}</b>, a sole proprietorship of ${SITE.proprietor}, GSTIN ${SITE.gstin}, with its registered office at ${SITE.address}. ChennaiTreat is a product of ${SITE.name}.</p>`;
+const who = `<p>This website, <a href="${SITE.url}">ak-systems.in</a>, is run by <b>${SITE.name}</b>, a sole proprietorship of ${SITE.proprietor}, GSTIN ${SITE.gstin}, with its registered office at ${SITE.address}. BookMyTreat is a product of ${SITE.name}.</p>`;
 const contactLine = `<p>Email <a href="mailto:${SITE.email}">${SITE.email}</a> or call <a href="tel:${SITE.phoneHref}">${SITE.phone}</a> (${SITE.hours}).</p>`;
 
-const privacy = () => legalPage('/privacy', 'Privacy policy', `Last updated ${SITE.updated}. Applies to ak-systems.in. The ChennaiTreat apps have their own <a href="${CT.site}/privacy" style="color:var(--blue);text-decoration:underline">privacy policy</a>.`, [
+const privacy = () => legalPage('/privacy', 'Privacy policy', `Last updated ${SITE.updated}. Applies to ak-systems.in. The BookMyTreat apps have their own <a href="${CT.site}/privacy" style="color:var(--blue);text-decoration:underline">privacy policy</a>.`, [
   ['Who we are', who],
   ['What we collect', `<p>When you use the contact form, email or call us, we collect:</p><ul><li>Your name, email address and mobile number</li><li>Your company name and the message you send</li><li>The topic you choose, such as a new project or support</li></ul><p>Like most websites, our hosting provider keeps basic technical logs (IP address, browser type, pages visited and time) for security. This website does not use advertising or tracking cookies.</p>`],
   ['How we use it', `<p>We use your details only to reply to you, prepare quotes, deliver services you asked for, send invoices, and meet our legal and tax duties. We do not sell your data and we do not send marketing messages unless you ask for them.</p>`],
@@ -250,18 +250,18 @@ const privacy = () => legalPage('/privacy', 'Privacy policy', `Last updated ${SI
   ['Contact and grievance', `<p>For any privacy question or complaint, contact our grievance officer, ${SITE.grievance.name}, at <a href="mailto:${SITE.grievance.email}">${SITE.grievance.email}</a>. ${''}See the <a href="/grievance/">grievance officer</a> page for details.</p>`],
 ]);
 
-const terms = () => legalPage('/terms', 'Terms of use', `Last updated ${SITE.updated}. These terms cover this website. Software projects are governed by the written proposal or agreement for each project. ChennaiTreat has its own <a href="${CT.site}/terms" style="color:var(--blue);text-decoration:underline">terms</a>.`, [
+const terms = () => legalPage('/terms', 'Terms of use', `Last updated ${SITE.updated}. These terms cover this website. Software projects are governed by the written proposal or agreement for each project. BookMyTreat has its own <a href="${CT.site}/terms" style="color:var(--blue);text-decoration:underline">terms</a>.`, [
   ['About these terms', who + `<p>By using this website you agree to these terms. If you do not agree, please do not use it.</p>`],
   ['Use of this website', `<p>You may browse and share pages from this website for personal and business information. You must not misuse it, try to break its security, or send unlawful or harmful content through the contact form.</p>`],
-  ['Content and trademarks', `<p>The text, design, logos and screenshots on this website, including the AK Systems and ChennaiTreat names and logos, belong to ${SITE.name}. Please ask before reusing them.</p>`],
+  ['Content and trademarks', `<p>The text, design, logos and screenshots on this website, including the AK Systems and BookMyTreat names and logos, belong to ${SITE.name}. Please ask before reusing them.</p>`],
   ['Projects and quotes', `<p>Information on this website is a general description of our services. It is not an offer. Scope, price, timelines and warranty for any project are agreed in writing before work starts, and that written agreement takes priority over this website.</p>`],
-  ['Links to other sites', `<p>This website links to other sites, such as chennaitreat.com and app stores. We are not responsible for the content of sites we do not run.</p>`],
+  ['Links to other sites', `<p>This website links to other sites, such as bookmytreat.in and app stores. We are not responsible for the content of sites we do not run.</p>`],
   ['Liability', `<p>We work to keep this website accurate and available, but it is provided as is. To the extent the law allows, ${SITE.name} is not liable for any loss caused by using this website.</p>`],
   ['Governing law', `<p>These terms are governed by the laws of India. Courts at Tiruchirappalli, Tamil Nadu have jurisdiction.</p>`],
   ['Contact', contactLine],
 ]);
 
-const refund = () => legalPage('/refund-policy', 'Refund and cancellation policy', `Last updated ${SITE.updated}. This policy covers payments to ${SITE.name} for software services. ChennaiTreat store subscriptions follow the <a href="${CT.site}/refund-policy" style="color:var(--blue);text-decoration:underline">ChennaiTreat refund policy</a>.`, [
+const refund = () => legalPage('/refund-policy', 'Refund and cancellation policy', `Last updated ${SITE.updated}. This policy covers payments to ${SITE.name} for software services. BookMyTreat store subscriptions follow the <a href="${CT.site}/refund-policy" style="color:var(--blue);text-decoration:underline">BookMyTreat refund policy</a>.`, [
   ['What this covers', `<p>${SITE.name} sells software services: design, development, testing, hosting setup and support. We do not sell or ship physical goods. Everything we deliver is delivered digitally, such as source code, app builds, documents and access to hosted software.</p>`],
   ['Quotes and advance payments', `<p>Each project starts with a written quote that lists the milestones, the amount for each milestone and what is delivered. Any advance payment is listed in that quote.</p>`],
   ['Cancelling a project', `<ul><li><b>Before work starts:</b> you can cancel and get a full refund of any advance paid.</li><li><b>After work starts:</b> you can cancel at any time. You pay for work done up to the cancellation date, and we refund the rest of any advance. You receive everything made up to that date.</li><li><b>Completed and accepted milestones</b> are not refundable.</li></ul>`],
@@ -273,22 +273,22 @@ const refund = () => legalPage('/refund-policy', 'Refund and cancellation policy
 
 const grievance = () => legalPage('/grievance', 'Grievance officer', `As required by the Information Technology Act 2000 and the Digital Personal Data Protection Act 2023.`, [
   ['Grievance officer', `<p><b>${SITE.grievance.name}</b><br>${SITE.name}, ${SITE.address}<br>Email: <a href="mailto:${SITE.grievance.email}">${SITE.grievance.email}</a><br>Phone: <a href="tel:${SITE.phoneHref}">${SITE.phone}</a> (${SITE.hours})</p>`],
-  ['How to raise a complaint', `<p>Email the grievance officer with your name, contact details, a description of the issue and any screenshots or reference numbers. This covers ak-systems.in and all AK Systems products, including ChennaiTreat.</p>`],
+  ['How to raise a complaint', `<p>Email the grievance officer with your name, contact details, a description of the issue and any screenshots or reference numbers. This covers ak-systems.in and all AK Systems products, including BookMyTreat.</p>`],
   ['What happens next', `<ul><li>We acknowledge your complaint within 24 hours.</li><li>We resolve it within 15 days, and tell you what we did.</li><li>If you are not satisfied, you can approach the Data Protection Board of India once it is in operation.</li></ul>`],
 ]);
 
 const notFound = () => `<section class="err404"><div class="wrap"><div class="big">404</div><h1 style="font-size:36px;margin:12px 0">This page could not be found</h1><p class="lead" style="margin:0 auto 28px">The link may be old or mistyped.</p><div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap"><a class="btn p" href="/">Go to home</a><a class="btn s" href="/contact/">Contact us</a></div></div></section>`;
 
 export const pages = [
-  { path: '/', title: 'Home', description: 'AK Systems designs, builds and runs quality web and mobile software, and operates ChennaiTreat, a local deals and voucher platform in Tamil Nadu.', body: home(), darkHero: true },
-  { path: '/products', title: 'Products', description: 'ChennaiTreat by AK Systems: a customer app, store partner app and admin portal for local deals and voucher redemption.', body: products() },
+  { path: '/', title: 'Home', description: 'AK Systems designs, builds and runs quality web and mobile software, and operates BookMyTreat, a local deals and voucher platform in Tamil Nadu.', body: home(), darkHero: true },
+  { path: '/products', title: 'Products', description: 'BookMyTreat by AK Systems: a customer app, store partner app and admin portal for local deals and voucher redemption.', body: products() },
   { path: '/services', title: 'Software services', description: 'Mobile apps, web portals, backend APIs, UI design, QA and cloud hosting from AK Systems, Tiruchirappalli.', body: services() },
   { path: '/quality', title: 'Quality approach', description: 'How AK Systems builds quality software: approved designs, code review, automated tests, security and a release checklist.', body: quality() },
-  { path: '/about', title: 'About', description: 'AK Systems is a GST registered software company from Tiruchirappalli, Tamil Nadu, and the company behind ChennaiTreat.', body: about() },
-  { path: '/contact', title: 'Contact', description: 'Contact AK Systems about a software project, ChennaiTreat or support. We reply within one working day.', body: contact() },
+  { path: '/about', title: 'About', description: 'AK Systems is a GST registered software company from Tiruchirappalli, Tamil Nadu, and the company behind BookMyTreat.', body: about() },
+  { path: '/contact', title: 'Contact', description: 'Contact AK Systems about a software project, BookMyTreat or support. We reply within one working day.', body: contact() },
   { path: '/privacy', title: 'Privacy policy', description: 'How AK Systems collects, uses and protects personal data on ak-systems.in.', body: privacy() },
   { path: '/terms', title: 'Terms of use', description: 'Terms of use for the AK Systems website.', body: terms() },
   { path: '/refund-policy', title: 'Refund and cancellation policy', description: 'Refund and cancellation policy for AK Systems software services.', body: refund() },
-  { path: '/grievance', title: 'Grievance officer', description: 'Grievance officer contact details for AK Systems and ChennaiTreat.', body: grievance() },
+  { path: '/grievance', title: 'Grievance officer', description: 'Grievance officer contact details for AK Systems and BookMyTreat.', body: grievance() },
   { path: '/404', title: 'Page not found', description: 'Page not found.', body: notFound() },
 ].map(p => ({ ...p, html: layout(p) }));

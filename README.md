@@ -23,8 +23,8 @@ Pages: `/`, `/products/`, `/services/`, `/quality/`, `/about/`, `/contact/`,
 ## Contact form
 
 By default the form opens the visitor's email app with the message filled in, addressed to
-`support@chennaitreat.com`. To receive messages directly, create a free form at
-https://formspree.io (sign up with support@chennaitreat.com), then put its URL in `formEndpoint`
+`support@bookmytreat.in`. To receive messages directly, create a free form at
+https://formspree.io (sign up with support@bookmytreat.in), then put its URL in `formEndpoint`
 in `site.config.mjs`.
 
 GitHub Pages (below) is the chosen host. Cloudflare Pages is an alternative.
